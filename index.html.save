@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RK India Website</title>
+<style>
+body {
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+h1 {
+  color: orange;
+}
+</style>
+</head>
+<body>
+<h1>Welcome to RK India</h1>
+<p>मेरी पहली वेबसाइट में आपका स्वागत है।</p>
+</body>
+</html>
+HTML
+pkg install python -y
+python -m http.server 8080
+
